@@ -1,5 +1,5 @@
 [project]
-name = "mp3-pipeline"
+name = "mp3-split"
 version = "0.1.0"
 description = "A CLI tool to split MP3 files in folders and subfolders"
 readme = "README.md"
@@ -10,4 +10,4 @@ dependencies = [
 ]
 
 [project.scripts]
-mp3-split = "mp3_pipeline.cli:main"
+mp3-split = "mp3_split.cli:main"
