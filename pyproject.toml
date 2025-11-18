@@ -1,0 +1,13 @@
+[project]
+name = "mp3-pipeline"
+version = "0.1.0"
+description = "A CLI tool to split MP3 files in folders and subfolders"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0.0",
+    "tqdm>=4.64.0",
+]
+
+[project.scripts]
+mp3-split = "mp3_pipeline.cli:main"
